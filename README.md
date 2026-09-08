@@ -42,6 +42,12 @@ Designed for fluid, natural human-AI voice conversations, PHI AI features instan
 - **Animation**: Motion (`motion`)
 - **Styling**: Tailwind CSS v4, Lucide Icons (`lucide-react`)
 - **Audio Processing**: Web Audio API, Custom VAD, Rime Sound Cues
+- **Rime Model ID**: coda
+- **Speaker/Voice**: Alpine(Primary), 50+ language model available
+- **Language**: 10
+- **Endpoint**: https://users.rime.ai/v1/rime-tts
+- **Audio Format**: mp3
+- **Transport/Framework**: Next.js Server-Side Proxy (/api/rime/tts) + livekit-plugins-rime over WebRTC 
 
 ---
 
