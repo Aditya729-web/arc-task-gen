@@ -40,7 +40,7 @@ When a voice request is received:
      ├── Stock Intent   ──► Finnhub Market Data API
      ├── Weather Intent ──► Real-Time Weather Engine
      ├── News Intent    ──► Live News Data Feed
-     └── Image Intent   ──► Gemini Generative Visual API
+     └── Image Intent   ──► Hugging Face Visual API
                 │
                 ▼
   [ Response Context Construction ]
