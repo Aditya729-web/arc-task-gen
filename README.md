@@ -36,7 +36,7 @@ Designed for fluid, natural human-AI voice conversations, PHI AI features instan
 
 - **Framework**: Next.js 15 (App Router, Server Actions, API Routes)
 - **AI / LLM Engine**: Groq SDK (`groq-sdk`), Model: `openai/gpt-oss-120b`
-- **Vision & Image Generation**: Google GenAI SDK (`@google/genai`)
+- **Vision & Image Generation**: Hugging Face GenAI SDK (`@huggingface`)
 - **3D & Graphics**: Three.js (`three`), `@types/three`
 - **Real-Time Streaming**: LiveKit Client & Server SDK (`livekit-client`, `livekit-server-sdk`)
 - **Animation**: Motion (`motion`)
