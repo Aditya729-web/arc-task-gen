@@ -144,7 +144,7 @@ Below are realistic voice commands supported by PHI AI:
    Set required API keys in `.env`:
    ```env
    GROQ_API_KEY=your_groq_api_key
-   GEMINI_API_KEY=your_gemini_api_key
+   HF_API_KEY=your_hf_api_key
    FINNHUB_API_KEY=your_finnhub_api_key
    ```
 3. **Run Application**:
