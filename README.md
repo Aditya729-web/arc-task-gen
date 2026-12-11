@@ -1,5 +1,8 @@
 # PHI AI 🎙️✨
 ## Website Link: https://phi-theta-livid.vercel.app/
+
+**Creators**
+Tirtharaj X Aditya X Seenjan
 **PHI AI** is an ultra-low latency, interactive real-time Voice & Visual AI Assistant built with Next.js 15, Groq LPU Inference, Google Gemini, Three.js 3D visuals, and Web Audio VAD (Voice Activity Detection).
 
 Designed for fluid, natural human-AI voice conversations, PHI AI features instant interruption handling, live financial & web data grounding, integrated image generation, and a responsive audio-reactive 3D visual orb.
